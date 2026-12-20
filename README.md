@@ -39,7 +39,7 @@ Personal developer portfolio for **Yadav Shivam Upendra** (Software Developer & 
    - *Web & API Integration*: RESTful APIs, JSON, Cross-Browser Compatibility, Frontend Debugging, Performance Optimization
    - *SIEM & Security Testing*: Splunk, ELK Stack, Wazuh, Microsoft Sentinel, Nmap, Nessus, OpenVAS, Burp Suite, Metasploit, Nikto, OWASP ZAP
    - *Forensics & Dev Tools*: Wireshark, Autopsy, FTK Imager, Volatility, CyberChef, PEStudio, Git & GitHub, Chrome DevTools, VS Code
-4. **Projects (`#projects`)** — Showcases **Aether Study**, **Personal Portfolio**, and **Team-Apex**.
+4. **Projects (`#projects`)** — Showcases **Aether Study**, **Personal Portfolio**, **Team-Apex**, and **Filezen**.
 5. **Achievements & Education (`#achievements`)** — Hover-reveal milestones for Parul University (`8.32` CGPA), Competitive Programming (`630+` solved), LeetCode, CodeChef & GeeksforGeeks, and GSEB Class XII (`71.69%`) & Class X (`83.67%`).
 6. **Capabilities (`#capabilities`)** — Swiper slider highlighting Frontend & API, SIEM & Logs, Security & Forensics, and Multi-Platform Architecture.
 7. **Contact & Footer (`#contact`)** — Direct email/phone links, social profiles, and contact form.
