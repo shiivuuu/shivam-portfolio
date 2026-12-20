@@ -1,4 +1,3 @@
-// Swiper's autoplay timer continues even when CSS animations are paused.
 (() => {
   const reduced = matchMedia("(width < 1200px) and (prefers-reduced-motion: reduce)");
   let restore;

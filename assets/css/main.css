@@ -1,131 +1,27 @@
-/* Media Breakpoint for Each Device End */
-/* ======================= Css table of contents Start =================================
-   * Template name: Unifex
-   * Version: 1.0
-   * Description: Unifex HTML Template
-   * Author: rox_themes
-   * Author-url: https://themeforest.net/user/rox_themes */
-/* **************************** Abstracts ****************************
-   ** Breakpoints
-   ** Functions
-   ** Variable
-
-   /* **************************** Components **************************** 
-   ** Accordion
-   ** Button
-   ** Form
-   ** Tab
-   ** Table
-   ** Toast
-
-   /* **************************** Layout **************************** 
-   ** Breadcrumb
-   ** Custom Accordion
-   ** Custom Cursor
-   ** Header
-   ** Footer
-   ** Mega Menu
-   ** Mobile nav menu
-   ** Nav Menu
-   ** Offcanvas
-   ** Pagination
-   ** Preloader
-   ** Range slider
-   ** Scroll top
-   ** Section Title
-   ** Slick
-
-   /* **************************** Partials **************************** 
-   ** About
-   ** Banner
-   ** Blog
-   ** Brand
-   ** Contact
-   ** Cta
-   ** Faq
-   ** Feature
-   ** Hover Animition
-   ** Image Cliping Effect
-   ** Line
-   ** Marquee
-   ** Portfolio
-   ** Pricing
-   ** Rtl
-   ** Service
-   ** Team
-   ** Testimonial
-
-
-   /* **************************** Utilities **************************** 
-   ** Animation
-   ** Bg img
-   ** Bg
-   ** Border
-   ** Classes
-   ** Colors hover
-   ** Colors
-   ** Cursor
-   ** Duration
-   ** Font size
-   ** Font
-   ** Gap
-   ** Grid
-   ** Group
-   ** Height
-   ** Hover Animation White
-   ** Inset
-   ** Line clamp
-   ** Line height
-   ** Margin
-   ** Max height
-   ** Max width
-   ** Outline
-   ** Overlay
-   ** Padding
-   ** Placeholder
-   ** Rotate
-   ** Rounded
-   ** Scale
-   ** Scrollbar
-   ** Shadow
-   ** Transform
-   ** Transition
-   ** Translate
-   ** Typography
-   ** Underline
-   ** Width
-   ** Z index
-
-   /* **************************** Partials **************************** 
-   ** RTL
-
-   ================================== Css table of contents End======================================== */
-/* Font Family*/
 @import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Phudu:wght@300..900&display=swap");
-/* ========================= Variable Css Start ======================== */
+
 :root {
-  /* Font Family Variable */
+
   --heading-font: "Phudu", sans-serif;
   --body-font: "Instrument Sans", sans-serif;
-  /* Font Size Variable Start */
+
   --heading-one: clamp(2rem, -0.0733rem + 6.3692vw, 4.25rem);
   --heading-two: clamp(1.75rem, 0.7133rem + 2.8846vw, 2.875rem);
   --heading-three: clamp(1.5rem, 0.3353rem + 2.1661vw, 2.5rem);
   --heading-four: clamp(1.25rem, 0.5569rem + 1.444vw, 2rem);
   --heading-five: clamp(1.125rem, 1.2rem + 0.722vw, 1.75rem);
   --heading-six: clamp(1rem, 0.769rem + 0.6813vw, 1.25rem);
-  /* Font Size End */
-  /* template main primary color */
+
   --main-h: 72;
   --main-s: 99%;
   --main-l: 50%;
   --main: var(--main-h) var(--main-s) var(--main-l);
-  /* template main secendary color */
+
   --main-two-h: 19;
   --main-two-s: 100%;
   --main-two-l: 50%;
   --main-two: var(--main-two-h) var(--main-two-s) var(--main-two-l);
-  /* White Color */
+
   --white: 0 0% 100%;
   --black: 208 76% 3%;
   --body: 204 16% 24%;
@@ -281,8 +177,6 @@
   --font-3xl: 1.875rem;
 }
 
-/* ========================= Variable Css End ======================== */
-/* =========================== Accordion Css start ============================= */
 .common-accordion .accordion-item:not(:last-child) {
   margin-block-end: 20px;
 }
@@ -332,8 +226,6 @@
   color: hsl(var(--heading-color));
 }
 
-/* ================================= Accordion Css End =========================== */
-/* ========================== Main Button Css Start =============== */
 .tw-hover-btn {
   position: relative;
   z-index: 1;
@@ -357,8 +249,6 @@
   height: 520px;
 }
 
-/* =========================== Main Button Css End =================== */
-/* =========================== Circle Button Css Start =================== */
 .tw-btn-circle {
   background: transparent;
 }
@@ -394,7 +284,6 @@
   transition: 0.4s;
 }
 
-/* =========================== Circle Button Css End =================== */
 .tw-primary-btn {
   padding: 7.5px 7.5px 7.5px 7.5px;
 }
@@ -449,8 +338,6 @@
   transform: translateY(-24px);
 }
 
-/* ================================= Form Css Start =========================== */
-/* input File Start */
 .common-file[type="file"] {
   line-height: 50px;
   padding: 0;
@@ -473,8 +360,6 @@
   color: hsl(var(--black));
 }
 
-/* input File End */
-/* Autofill Css */
 input:-webkit-autofill,
 input:-webkit-autofill:hover,
 input:-webkit-autofill:focus,
@@ -498,8 +383,6 @@ textarea:-webkit-autofill {
   caret-color: hsl(var(--heading-color));
 }
 
-/* Autofill Css End */
-/* Number Arrow None */
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
@@ -509,7 +392,6 @@ input[type="number"] {
   -moz-appearance: textfield;
 }
 
-/* Custom Checkbox & Radio Css Start */
 .common-check {
   display: flex;
   align-items: center;
@@ -594,8 +476,6 @@ input[type="number"] {
   opacity: 1;
 }
 
-/* Custom Checkbox & Radio Css End */
-/* Switch Css Start */
 .form-switch {
   padding-inline-start: 0;
 }
@@ -629,9 +509,6 @@ input[type="number"] {
   transition: 0.2s linear;
 }
 
-/* Switch Css End */
-/* ================================= Form Css End =========================== */
-/* ================================= Tab Css Start =========================== */
 .common-tab .nav-item .nav-link.active {
   color: hsl(var(--white)) !important;
   border-color: hsl(var(--main)) !important;
@@ -640,8 +517,6 @@ input[type="number"] {
   color: var(--main-600);
 }
 
-/* ================================= Tab Css End =========================== */
-/* ======================= Common Table Css Start ======================= */
 .table > :not(caption) > * > * {
   border-bottom: 0;
 }
@@ -665,13 +540,11 @@ input[type="number"] {
   padding-inline-end: 0;
 }
 
-/* ======================= Common Table Css End ======================= */
-/* Toast Message Css start  */
 :root {
-  --success-600: #16a34a; /* Green */
-  --danger-600: #dc2626; /* Red */
-  --warning-600: #d97706; /* Amber */
-  --info-600: #0284c7; /* Sky Blue */
+  --success-600: #16a34a;
+  --danger-600: #dc2626;
+  --warning-600: #d97706;
+  --info-600: #0284c7;
 }
 
 #toast-container {
@@ -803,8 +676,6 @@ input[type="number"] {
   background-color: var(--info-600);
 }
 
-/* Toast Message Css End  */
-/* ================================= Typography Css Start =========================== */
 * {
   margin: 0;
   padding: 0;
@@ -946,8 +817,6 @@ input:focus-visible {
   box-shadow: none;
 }
 
-/* ================================= Typography Css End =========================== */
-/* Bg Image Css Start */
 .bg-img {
   background-size: cover;
   background-repeat: no-repeat;
@@ -956,8 +825,6 @@ input:focus-visible {
   height: 100%;
 }
 
-/* Bg Image Css End */
-/* hover bg class start */
 .bg-main-50 {
   background-color: var(--main-50) !important;
 }
@@ -1223,7 +1090,6 @@ input:focus-visible {
   background-color: hsl(var(--white) / 0.06);
 }
 
-/* hover bg class end */
 .border-main-50 {
   border-color: var(--main-50) !important;
 }
@@ -1604,7 +1470,6 @@ input:focus-visible {
   border-color: transparent !important;
 }
 
-/* Colors class start */
 .text-main-50 {
   color: var(--main-50);
 }
@@ -1742,8 +1607,6 @@ input:focus-visible {
   color: var(--main-600);
 }
 
-/* Colors class End */
-/* Hover color class start */
 .hover-text-main-50:hover {
   color: var(--main-50) !important;
 }
@@ -1868,7 +1731,6 @@ input:focus-visible {
   color: var(--neutral-950) !important;
 }
 
-/* Text Color */
 .hover-text-white:hover {
   color: #fff !important;
 }
@@ -1879,7 +1741,6 @@ input:focus-visible {
   color: hsl(var(--body-color)) !important;
 }
 
-/* Hover color class end */
 .cursor-pointer {
   cursor: pointer;
 }
@@ -1892,7 +1753,6 @@ input:focus-visible {
   outline: 0 !important;
 }
 
-/* ================================= Classes Css Start =========================== */
 @media screen and (min-width: 425px) and (max-width: 575px) {
   .col-xs-6 {
     width: 50%;
@@ -1911,8 +1771,6 @@ input:focus-visible {
   opacity: 0.1;
 }
 
-/* ================================= Classes Css End =========================== */
-/* Font Size Class Start */
 .text-inherit {
   font-size: inherit;
 }
@@ -1945,7 +1803,6 @@ input:focus-visible {
   font-size: 1.875rem;
 }
 
-/* Font Size Class End */
 .tw-text-05 {
   font-size: 0.125rem;
 }
@@ -2090,7 +1947,6 @@ input:focus-visible {
   font-size: 7.5rem;
 }
 
-/* Font Size Class End */
 .font-heading {
   font-family: var(--heading-font);
 }
@@ -2098,7 +1954,6 @@ input:focus-visible {
   font-family: var(--body-font);
 }
 
-/* Height Css Class Start */
 .tw-h-05 {
   height: 0.125rem;
 }
@@ -2290,8 +2145,6 @@ input:focus-visible {
   min-height: 210px !important;
 }
 
-/* Height Css Class End */
-/* Hover animation white css start */
 .hover-animation-white {
   position: relative;
   overflow: hidden;
@@ -2313,8 +2166,6 @@ input:focus-visible {
   background-color: transparent;
 }
 
-/* Hover animation white css end */
-/* Gap Css start */
 .tw-gap-05 {
   gap: var(--size-05);
 }
@@ -2472,8 +2323,6 @@ input:focus-visible {
   gap: clamp(1.5rem, -24.8393rem + 28.0952vw, 4.625rem);
 }
 
-/* Gap Css end */
-/* ======================== Group Css Start =============================== */
 .group:hover .group-hover-text-white {
   color: hsl(var(--white)) !important;
 }
@@ -2525,8 +2374,6 @@ input:focus-visible {
   filter: brightness(0) invert(0);
 }
 
-/* ======================== Group Css End =============================== */
-/* grid css start */
 .grid-cols-2 {
   grid-template-columns: 1fr 1fr;
 }
@@ -2542,8 +2389,6 @@ input:focus-visible {
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 }
 
-/* grid css end */
-/* Inset class start */
 .tw-start-0 {
   inset-inline-start: 0;
 }
@@ -2567,8 +2412,6 @@ input:focus-visible {
   inset-inline-end: auto;
 }
 
-/* Inset class End */
-/* Line Clamp start */
 .line-clamp-1 {
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -2598,8 +2441,6 @@ input:focus-visible {
   -webkit-line-clamp: 4;
 }
 
-/* Line Clamp End */
-/* ================================= Margin Css Start =========================== */
 .tw-m-05 {
   margin: var(--size-05);
 }
@@ -3692,8 +3533,6 @@ input:focus-visible {
   }
 }
 
-/* ================================= Margin Css End =========================== */
-/* Max Height Css Class Start */
 .tw-max-h-screen {
   max-height: 100vh;
 }
@@ -3701,8 +3540,6 @@ input:focus-visible {
   max-height: 80px;
 }
 
-/* Max Height Css Class End */
-/* Max width Css Class Start */
 .max-w-56-px {
   max-width: 56px;
 }
@@ -3719,8 +3556,6 @@ input:focus-visible {
   max-width: 1290px;
 }
 
-/* Max width Css Class End */
-/* Overlay Start */
 .overlay {
   position: fixed;
   width: 100%;
@@ -3763,8 +3598,6 @@ input:focus-visible {
   opacity: 1;
 }
 
-/* Overlay End */
-/* ================================= Padding Css Start =========================== */
 .tw-p-05 {
   padding: var(--size-05);
 }
@@ -4873,8 +4706,6 @@ input:focus-visible {
   }
 }
 
-/* ================================= Padding Css End =========================== */
-/* Placeholder Classes Start */
 .tw-placeholder-text-neutral-100::placeholder {
   color: var(--neutral-100);
 }
@@ -4911,44 +4742,38 @@ input:focus-visible {
   transition: 0.2s linear;
 }
 
-/* Placeholder Classes End */
-/* Border Radius Css Start */
 .tw-rounded {
-  border-radius: 0.25rem; /* 4px */
+  border-radius: 0.25rem;
 }
 .tw-rounded-none {
   border-radius: 0px;
 }
 .tw-rounded-sm {
-  border-radius: 0.125rem; /* 2px */
+  border-radius: 0.125rem;
 }
 .tw-rounded-md {
-  border-radius: 0.375rem; /* 6px */
+  border-radius: 0.375rem;
 }
 .tw-rounded-lg {
-  border-radius: 0.5rem; /* 8px */
+  border-radius: 0.5rem;
 }
 .tw-rounded-xl {
-  border-radius: 0.75rem; /* 12px */
+  border-radius: 0.75rem;
 }
 .tw-rounded-2xl {
-  border-radius: 1rem; /* 16px */
+  border-radius: 1rem;
 }
 .tw-rounded-3xl {
-  border-radius: 1.5rem; /* 24px */
+  border-radius: 1.5rem;
 }
 .tw-rounded-4xl {
-  border-radius: 2rem; /* 24px */
+  border-radius: 2rem;
 }
 
-/* Border Radius Css End */
-/* Rotate Css Start */
 .tw-hover-rotate-360:hover {
   transform: rotate(260deg);
 }
 
-/* Rotate Css End */
-/* Hover Scale Css start */
 .tw-scale-04 {
   transform: scale(0.4);
 }
@@ -4987,8 +4812,6 @@ input:focus-visible {
   transform: scale(3);
 }
 
-/* Hover Scale Css End */
-/* Active Scale Css End */
 .active-scale-09:active {
   transform: scale(0.9);
 }
@@ -5002,8 +4825,6 @@ input:focus-visible {
   transform: scale(1.02);
 }
 
-/* Active Scale Css End */
-/* Hide Scroll bar Css For Custom Modal */
 .scroll-hide {
   position: absolute;
   overflow-y: hidden;
@@ -5025,7 +4846,6 @@ input:focus-visible {
   width: calc(100% - 0px);
 }
 
-/* Hide Scroll bar Css For Custom Modal End */
 .scroll-sm::-webkit-scrollbar {
   width: 6px;
 }
@@ -5052,13 +4872,10 @@ input:focus-visible {
   height: 6px;
 }
 
-/* Box shadow start */
 .common-shadow {
   box-shadow: 0 6px 30px 0px rgba(0, 0, 0, 0.0392156863);
 }
 
-/* Box shadow End */
-/* transition Css Class start */
 .tw-transition {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
@@ -5081,7 +4898,6 @@ input:focus-visible {
   transition: 0.6s;
 }
 
-/* transition Css Class End */
 .tw-duration-75 {
   transition-duration: 75ms;
 }
@@ -5101,8 +4917,6 @@ input:focus-visible {
   transition-duration: 500ms;
 }
 
-/*================================== Translate Css Start ==================================*/
-/* Translate X */
 .tw-translate-x-50 {
   transform: var(--translate-x-50);
 }
@@ -5115,7 +4929,6 @@ input:focus-visible {
   transform: var(--translate-x-50) var(--translate-y-50);
 }
 
-/* Translate Y */
 .tw--translate-y-50 {
   transform: var(--translate-y-50);
 }
@@ -5142,7 +4955,6 @@ input:focus-visible {
   transform: translateY(-4px);
 }
 
-/* Translate X */
 .hover--translate-x-05:hover {
   transform: translateX(-2px);
 }
@@ -5153,8 +4965,6 @@ input:focus-visible {
   transform: translateX(-8px);
 }
 
-/*================================== Translate Css End  ==================================*/
-/* Transform Css Start */
 .origin-left {
   transform-origin: left;
 }
@@ -5163,8 +4973,6 @@ input:focus-visible {
   object-position: top;
 }
 
-/* Transform Css End */
-/* Text Decoration Start */
 .hover-underline:hover {
   text-decoration: underline;
 }
@@ -5172,8 +4980,6 @@ input:focus-visible {
   text-decoration: none;
 }
 
-/* Text Decoration End */
-/* width Css Class start */
 .tw-w-05 {
   width: 0.125rem;
 }
@@ -5353,8 +5159,6 @@ input:focus-visible {
   width: max-content;
 }
 
-/* width Css Class End */
-/* Z index css start */
 .tw-z-99 {
   z-index: 99;
 }
@@ -5373,9 +5177,6 @@ input:focus-visible {
   z-index: 5 !important;
 }
 
-/* Z index css End */
-/* ======================== Animation Css Start ==================================== */
-/* Raw animations start here */
 .animation-item:hover .animate__bounce {
   animation: bounce 1.5s;
 }
@@ -5712,7 +5513,7 @@ input:focus-visible {
     background-position: 10% 5%;
   }
 }
-/* ======================== Animation Css End ==================================== */
+
 .tw-container-1470-px {
   max-width: 1470px;
 }
@@ -5726,7 +5527,6 @@ input:focus-visible {
   max-width: 1800px;
 }
 
-/* ================================= preload Css Start =========================== */
 .preloader {
   position: fixed;
   height: 100vh;
@@ -5821,8 +5621,7 @@ input:focus-visible {
     opacity: 0;
   }
 }
-/* ================================= preload Css End ===========================  */
-/* ============= Header Start Here ======================= */
+
 .header {
   border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
 }
@@ -5913,10 +5712,6 @@ input:focus-visible {
   filter: brightness(0) invert(1);
 }
 
-/* Header Menu and Submenu Css Start */
-/* Submenu End */
-/* Header Menu and Submenu Css End */
-/* ================================= Header Css End =========================== */
 .breadcrumb {
   background: #f4f2ee;
   padding-block: 200px 133px;
@@ -6419,7 +6214,6 @@ input:focus-visible {
   opacity: 0;
 }
 
-/* Mega menu css start */
 .main-menu ul li .tw-submenu.submenu.has-homemenu {
   width: 100%;
   padding: 30px 30px 10px 30px;
@@ -6565,8 +6359,6 @@ input:focus-visible {
   position: static;
 }
 
-/* Mega menu css end */
-/* Mobile Menu Start */
 .tw-main-menu-mobile .tw-submenu {
   display: none;
 }
@@ -6768,8 +6560,6 @@ input:focus-visible {
   transition: none !important;
 }
 
-/* Mobile Menu Start */
-/* Mega menu mobile device Start */
 .tw-main-menu-mobile .homemenu-thumb {
   position: relative;
 }
@@ -6825,13 +6615,10 @@ input:focus-visible {
   transform: translateY(15px);
 }
 
-/* Mega menu mobile device End */
-/* One Page Menu Active Start */
 .tw-onepage-menu li a.active {
   color: var(--main-two-600);
 }
 
-/* One Page Menu Active End */
 .body-overlay {
   position: fixed;
   top: 0;
@@ -7500,7 +7287,6 @@ input:focus-visible {
   color: var(--main-two-600);
 }
 
-/* ===================== Scroll to Top Start ================================= */
 .back-to-top-wrapper {
   position: fixed;
   right: 50px;
@@ -7540,8 +7326,6 @@ input:focus-visible {
   transform: translateY(-4px);
 }
 
-/* ===================== Scroll to Top End ================================= */
-/* Custom Cursor Css Start */
 body.tw-magic-cursor #magic-cursor {
   display: block;
 }
@@ -7568,8 +7352,6 @@ body.tw-magic-cursor #magic-cursor {
   color: transparent;
 }
 
-/* Ball view 
-============= */
 #ball .ball-view {
   position: absolute;
   opacity: 0;
@@ -7594,8 +7376,6 @@ body.tw-magic-cursor #magic-cursor {
   font-family: "Phosphor";
 }
 
-/* Ball drag 
-============= */
 #ball .ball-drag {
   position: absolute;
   display: block;
@@ -7628,14 +7408,14 @@ body.tw-magic-cursor #magic-cursor {
 }
 
 #ball .ball-drag::before {
-  content: "\f104"; /* Font Awesome */
+  content: "\f104";
   left: 0;
   transform: translate3d(-30px, 0, 0);
   transition: all 0.25s;
 }
 
 #ball .ball-drag::after {
-  content: "\f105"; /* Font Awesome */
+  content: "\f105";
   right: 0;
   transform: translate3d(30px, 0, 0);
   transition: all 0.25s;
@@ -7652,7 +7432,6 @@ body.tw-magic-cursor #magic-cursor {
   cursor: none;
 }
 
-/* Custom Cursor Css End */
 .section-subtitle {
   padding-inline-start: 80px;
 }
@@ -7888,7 +7667,6 @@ body.tw-magic-cursor #magic-cursor {
   mix-blend-mode: difference;
 }
 
-/* ================================== rtl css start ================================== */
 .text-start {
   text-align: start !important;
 }
@@ -7978,7 +7756,6 @@ body.tw-magic-cursor #magic-cursor {
   content: "\e13a";
 }
 
-/* ================================== rtl css End ================================== */
 .banner-area {
   background: #02090f;
   padding: 190px 0 65px;
@@ -8688,8 +8465,6 @@ body.tw-magic-cursor #magic-cursor {
   border-radius: 10px;
 }
 
-/* brand css end */
-/* Marquee css start */
 .marquee {
   display: flex;
   flex-direction: column;
@@ -8719,7 +8494,6 @@ body.tw-magic-cursor #magic-cursor {
   -webkit-text-stroke-color: hsl(var(--white));
 }
 
-/* Marquee css end */
 .portfolio-paragraph {
   max-width: 559px;
   width: 100%;
@@ -10069,11 +9843,6 @@ body.tw-magic-cursor #magic-cursor {
   }
 }
 
-/*# sourceMappingURL=main.css.map */
-
-/* ==========================================================================
-   In-page Section Anchors & Functional Contact Form
-   ========================================================================== */
 #home,
 #about,
 #skills,
@@ -10114,7 +9883,6 @@ body.tw-magic-cursor #magic-cursor {
   box-shadow: 0 12px 32px rgba(249, 85, 36, 0.45) !important;
 }
 
-/* Functional Contact Section Styles */
 .footer-three-form .form-label {
   font-size: 0.9375rem;
   letter-spacing: 0.02em;

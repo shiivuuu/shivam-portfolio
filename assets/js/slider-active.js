@@ -1,21 +1,6 @@
-/***************************************************
-==================== JS INDEX ======================
-****************************************************
-
-01. Brand Js
-02. Testimonial Js
-03. Service Js
-04. Marquee Js
-05. Testimonial Two Js
-06. Testimonial Three Js
-
-****************************************************/
-
 (function ($) {
   "use strict";
 
-  ////////////////////////////////////////////////////
-  // 01. Brand Js
   var slider = new Swiper(".brand-active", {
     slidesPerView: 1,
     spaceBetween: 30,
@@ -44,8 +29,6 @@
     },
   });
 
-  ////////////////////////////////////////////////////
-  // 02. Testimonial Js
   var slider = new Swiper(".testimonial-active", {
     slidesPerView: 3,
     spaceBetween: 10,
@@ -69,15 +52,13 @@
         slidesPerView: 1,
       },
     },
-    // Navigation arrows
+
     navigation: {
       nextEl: ".slider-next",
       prevEl: ".slider-prev",
     },
   });
 
-  ////////////////////////////////////////////////////
-  // 03. Service Js
   var slider = new Swiper(".service-active", {
     slidesPerView: 1,
     spaceBetween: 30,
@@ -93,8 +74,6 @@
     },
   });
 
-  ////////////////////////////////////////////////////
-  // 04. Marquee Js
   if ($(".marquee_left").length) {
     $(".marquee_left").marquee({
       speed: 50,
@@ -109,8 +88,6 @@
     });
   }
 
-  ////////////////////////////////////////////////////
-  // 06. Testimonial Three Js
   var slider = new Swiper(".testimonial-three-active", {
     slidesPerView: 2,
     spaceBetween: 10,
@@ -134,7 +111,7 @@
         slidesPerView: 1,
       },
     },
-    // Navigation arrows
+
     navigation: {
       nextEl: ".slider-next",
       prevEl: ".slider-prev",

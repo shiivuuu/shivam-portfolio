@@ -1,26 +1,6 @@
-/***************************************************
-==================== JS INDEX ======================
-****************************************************
-
-01. Smooth Scroll & ScrollSmoother Js
-02. Char SplitText Js
-03. Text Invert / SplitText Js
-04. Button Hover Js
-05. Banner Title GSAP
-06. Footer Title GSAP
-07. Portfolio Panel Js
-08. Image Clipping Effect (9-Polygon Mask)
-09. Hover Reveal (Achivements/Feature Cursor Thumbnails)
-10. Testimonial Shape Effect
-11. Portfolio Three Shape Pinned Effect
-
-****************************************************/
-
 (function ($) {
   "use strict";
 
-  ////////////////////////////////////////////////////
-  // 01. Smooth Scroll & ScrollSmoother Js
   let smoother = null;
   if ($("#smooth-wrapper").length && $("#smooth-content").length) {
     if (typeof gsap !== "undefined") {
@@ -47,7 +27,6 @@
     }
   }
 
-  // Single-Page In-Page Smooth Scroll Navigation
   $(document).on("click", 'a[href^="#"]', function (event) {
     var href = $(this).attr("href");
     if (!href || href === "#" || href.length <= 1) return;
@@ -56,7 +35,6 @@
     if (target.length) {
       event.preventDefault();
 
-      // Close mobile offcanvas if open
       if ($(".tw-offcanvas-2-area").hasClass("opened")) {
         $(".tw-text-hover-effect-word").removeClass("animated-text");
         $(".tw-offcanvas-2-area").removeClass("opened");
@@ -95,8 +73,6 @@
     }
   });
 
-  ////////////////////////////////////////////////////
-  // 02. Char SplitText Js
   if ($(window).width() > 576 && $(".tw-char-animation").length > 0) {
     let char_come = gsap.utils.toArray(".tw-char-animation");
     char_come.forEach((splitTextLine) => {
@@ -129,8 +105,6 @@
     });
   }
 
-  ////////////////////////////////////////////////////
-  // 03. Text Invert / SplitText Js
   if ($(".tw-sub-tilte").length) {
     var agtsub = $(".tw-sub-tilte");
     if (agtsub.length > 0) {
@@ -197,8 +171,6 @@
     }
   }
 
-  ////////////////////////////////////////////////////
-  // 04. Button Hover Js
   $(".tw-hover-btn").on("mouseenter", function (e) {
     var x = e.pageX - $(this).offset().left;
     var y = e.pageY - $(this).offset().top;
@@ -260,8 +232,6 @@
     });
   });
 
-  ////////////////////////////////////////////////////
-  // 05. Banner Title GSAP Responsive matchMedia
   const mm = gsap.matchMedia();
   mm.add(
     {
@@ -374,8 +344,6 @@
     },
   );
 
-  ////////////////////////////////////////////////////
-  // 06. Footer Title
   if ($(".animated-title").length > 0) {
     let cta = gsap.timeline({
       repeat: -1,
@@ -463,8 +431,6 @@
     });
   }
 
-  ////////////////////////////////////////////////////
-  // 07. Portfolio Panel Js
   let otherSections = document.querySelectorAll(".portfolio-panel");
   if (otherSections.length > 0) {
     gsap.set(otherSections, {
@@ -487,8 +453,6 @@
     });
   }
 
-  ///////////////////////
-  // 08. Image Clipping Effect (9-Polygon Mask Unfold)
   document.addEventListener("DOMContentLoaded", () => {
     const initialClipPaths = [
       "polygon(0% 0%, 0% 0%, 0% 0%, 0% 0%)",
@@ -568,8 +532,6 @@
     });
   });
 
-  ///////////////////////
-  // 09. Hover Reveal (Feature/Achievements Cursor Preview)
   const hoverItem = document.querySelectorAll(".hover__reveal-item");
   function moveImage(e, item, index) {
     const rect = item.getBoundingClientRect();
@@ -585,8 +547,6 @@
     });
   });
 
-  ///////////////////////
-  // 10. Testimonial Two Shape Effect
   let nn = gsap.matchMedia();
   nn.add("(min-width: 1199px)", () => {
     if ($(".testimonial-two-shape").length) {
@@ -607,8 +567,6 @@
     }
   });
 
-  ///////////////////////
-  // 11. Portfolio Three Effect (Pinned works title)
   if ($(".portfolio-three-shape").length && $(".portfolio-three-area").length) {
     gsap.to(".portfolio-three-shape", {
       scrollTrigger: {
